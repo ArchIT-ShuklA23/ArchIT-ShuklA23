@@ -1,65 +1,80 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2F81F7&height=200&section=header&text=Archit%20Shukla&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Archit Shukla" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,50:7B2FF7,100:FF2E97&height=250&section=header&text=ARCHIT%20SHUKLA&fontSize=60&fontColor=ffffff&stroke=00F7FF&strokeWidth=1&animation=twinkling" width="100%" alt="Archit Shukla" />
 
-<h1>Hi, I'm Archit Shukla 👋</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=800&color=00F7FF&center=true&vCenter=true&width=750&height=60&lines=%3E+AI%2FML+%26+DATA+ENGINEER;%3E+KNOWLEDGE+DISTILLATION+RESEARCH;%3E+PYTHON+%7C+LLMs+%7C+DATA+PIPELINES;%3E+SYSTEM+STATUS%3A+ONLINE" alt="AI/ML and Data Engineer, knowledge distillation research, Python, LLMs, data pipelines" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=AI%2FML+%26+Data+Engineer;M.Tech+Software+Engineering%2C+LDCE;Python+%7C+LLMs+%7C+Data+Pipelines" alt="AI/ML and Data Engineer, M.Tech Software Engineering at LDCE, Python, LLMs, Data Pipelines" />
+<br/>
 
-<p>
-<a href="https://www.linkedin.com/in/architshukla23/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:work.archits@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://drive.google.com/drive/folders/1KANspw7NNVr9KiP1xgSwhMEF5_zyRRri?usp=sharing"><img src="https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=ArchIT-ShuklA23&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<a href="https://www.linkedin.com/in/architshukla23/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logoColor=00F7FF&labelColor=0D1117&color=00F7FF" alt="LinkedIn" /></a>
+<a href="mailto:work.archits@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7B2FF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://drive.google.com/drive/folders/1KANspw7NNVr9KiP1xgSwhMEF5_zyRRri?usp=sharing"><img src="https://img.shields.io/badge/RESUME-FF2E97?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<img src="https://komarev.com/ghpvc/?username=ArchIT-ShuklA23&label=VISITORS&color=7B2FF7&style=for-the-badge" alt="Profile views" />
 
 </div>
 
-## About me
+## ⚡ `> whoami`
 
-I'm an M.Tech (Software Engineering) student at L.D. College of Engineering, Ahmedabad. I work with Python, SQL and large language models, and I build data and ML pipelines. Before this I did my B.Tech in Computer Engineering at Marwadi University.
+```python
+class ArchitShukla:
+    role      = "AI/ML & Data Engineer"
+    studying  = "M.Tech (Software Engineering), L.D. College of Engineering"
+    research  = "Knowledge Distillation for Efficient Reasoning"
+    interests = ["Data Pipelines", "Generative AI", "Python Automation"]
+    languages = ["English", "Hindi", "Gujarati"]
+```
 
-- 🔭 Working on knowledge distillation for efficient reasoning (M.Tech research)
-- 💼 Interested in data engineering, generative AI and Python automation
-- 📫 Reach me at work.archits@gmail.com
+## 🧠 `> current_research`
 
-## Projects
+**Knowledge Distillation for Efficient Reasoning** (ongoing). The aim is to move reasoning ability from a 70B Llama teacher into a 0.5B student and cut inference cost and latency.
 
-### Knowledge Distillation for Efficient Reasoning (ongoing)
-An end-to-end pipeline that distills a 70B Llama teacher model into a 0.5B student. The goal is to keep reasoning ability while cutting inference cost and latency. I handle dataset preparation with PyTorch and Transformers, the knowledge transfer step, and evaluation of the compressed model.
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0D1117','primaryTextColor':'#00F7FF','primaryBorderColor':'#7B2FF7','lineColor':'#FF2E97'}}}%%
+flowchart LR
+    A[Llama 70B Teacher] --> B[Answer-match Filter]
+    B --> C[3-stage Curriculum]
+    C --> D[Qwen2.5 0.5B + LoRA]
+    D --> E[GRPO]
+```
 
-### Knovos GRC: Python automation
-Automated test cases for a GRC product with Python and Selenium, checked data in UI grids and forms, and built reusable automation frameworks.
+## 🚀 `> projects`
 
-`Python` `Selenium` `WebDriver`
+| Project | What it does | Stack |
+|---|---|---|
+| 🛡️ **Knovos GRC Automation** | Automated GRC product tests, validated data in UI grids and forms, built reusable frameworks | Python, Selenium, WebDriver |
+| 🎙️ **AI Voice Assistant** | Runs web searches, media playback and system commands by voice | Python, Speech Recognition, Pyttsx3, Selenium, OpenCV, MongoDB |
 
-### AI Voice Assistant
-A voice assistant that runs web searches, media playback and system commands. It stores data in MongoDB and uses OpenCV for computer vision tasks.
-
-`Python` `Speech Recognition` `Pyttsx3` `Selenium` `OpenCV` `MongoDB`
-
-## Tech stack
+## 🛠️ `> tech_arsenal`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,js,react,nodejs,dotnet,html,css,wordpress&perline=9" alt="Python, PyTorch, JavaScript, React, Node.js, .NET, HTML, CSS, WordPress" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,js,react,nodejs,dotnet,html,css,wordpress&perline=9&theme=dark" alt="Python, PyTorch, JavaScript, React, Node.js, .NET, HTML, CSS, WordPress" />
 
-<img src="https://skillicons.dev/icons?i=aws,mongodb,linux,git,github,selenium,vscode&perline=9" alt="AWS, MongoDB, Linux, Git, GitHub, Selenium, VS Code" />
+<img src="https://skillicons.dev/icons?i=aws,mongodb,linux,git,github,selenium,vscode&perline=9&theme=dark" alt="AWS, MongoDB, Linux, Git, GitHub, Selenium, VS Code" />
+
+<br/>
+
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&color=00F7FF)
+![ML](https://img.shields.io/badge/MACHINE_LEARNING-7B2FF7?style=for-the-badge)
+![DL](https://img.shields.io/badge/DEEP_LEARNING-FF2E97?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00B8D4?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLMs-7B2FF7?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/GENERATIVE_AI-FF2E97?style=for-the-badge)
+![Prompt](https://img.shields.io/badge/PROMPT_ENGINEERING-00B8D4?style=for-the-badge)
+![REST](https://img.shields.io/badge/REST_APIs-7B2FF7?style=for-the-badge)
+![Jira](https://img.shields.io/badge/JIRA-FF2E97?style=for-the-badge)
 
 </div>
 
-Also: SQL, Machine Learning, Deep Learning, NLP, LLMs, Generative AI, Prompt Engineering, REST APIs, Jira.
-
-## Experience
+## 💼 `> experience`
 
 | Role | Company | Duration | Work |
 |---|---|---|---|
-| Python Developer | Knovos | Jan 2025 to Jun 2025 | Python scripts for task automation, OOP and design patterns, troubleshooting with senior developers |
-| Web Developer | Ally Soft Solutions | May 2024 to Jul 2024 | Data-driven pages in HTML, CSS, JavaScript and React, UX improvements, documentation |
-| Virtual Intern, Networking | Cisco | May 2023 to Jun 2023 | Router and switch configuration, IP addressing, subnetting, VLANs |
+| Python Developer | Knovos | Jan 2025 to Jun 2025 | Task automation scripts, OOP and design patterns, troubleshooting |
+| Web Developer | Ally Soft Solutions | May 2024 to Jul 2024 | Data-driven pages with React, UX improvements, documentation |
+| Virtual Intern, Networking | Cisco | May 2023 to Jun 2023 | Router and switch configuration, subnetting, VLANs |
 
-## Education
+## 🎓 `> education`
 
 | Degree | Institute | Year | CPI / % |
 |---|---|---|---|
@@ -68,34 +83,21 @@ Also: SQL, Machine Learning, Deep Learning, NLP, LLMs, Generative AI, Prompt Eng
 | XII (GSEB) | Gyanmanjari Vidyapith, Bhavnagar | 2021 | 85% |
 | X (GSEB) | Gyanmanjari Modern School, Bhavnagar | 2019 | 84% |
 
-## Achievements
+## 📜 `> certifications`
 
-- 5-star badge in C, C++, Java and SQL on HackerRank, with 6,455+ Hackos
-- Global rank 136 in CodeChef contest 117D4
-- 50 Days Badge on LeetCode (2024)
-- Campus Face of Marwadi University, appointed by Internshala
-- Participant, CodeCarnival National Hackathon at Atmiya University
+| Domain | Certifications |
+|---|---|
+| 🗄️ Programming & Database | Database Programming with SQL (Oracle Academy); Python Data Structures, Programming for Everybody, C for Everyone (Coursera) |
+| ☁️ Cloud & DevOps | AWS Academy Cloud Foundations, NDG Linux Essentials |
+| 🤖 AI/ML & Data Science | Explore Machine Learning using Python, Introduction to Deep Learning, Machine Learning with scikit-learn in Python |
+| 🔐 Networking & Security | CCNAv7 (Introduction to Networks; Switching, Routing and Wireless Essentials), Cisco Cybersecurity Essentials, CyberOps Associate |
 
-<details>
-<summary><b>Certifications</b></summary>
+## 🏆 `> achievements`
 
-- **Programming and databases:** Database Programming with SQL (Oracle Academy); Python Data Structures, Programming for Everybody, C for Everyone (Coursera)
-- **Cloud and DevOps:** AWS Academy Cloud Foundations, NDG Linux Essentials
-- **AI/ML and data science:** Explore Machine Learning using Python, Introduction to Deep Learning, Machine Learning with scikit-learn in Python
-- **Networking and security:** CCNAv7 (Introduction to Networks; Switching, Routing and Wireless Essentials), Cisco Cybersecurity Essentials, CyberOps Associate
+- ⭐ 5-star badge in C, C++, Java and SQL on HackerRank, with 6,455+ Hackos
+- 🥇 Global rank 136 in CodeChef contest 117D4
+- 🔥 50 Days Badge on LeetCode (2024)
+- 🎯 Campus Face of Marwadi University, appointed by Internshala
+- 💻 Participant, CodeCarnival National Hackathon at Atmiya University
 
-</details>
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArchIT-ShuklA23&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-
-</div>
-
-## Beyond code
-
-I write journals, play table tennis and listen to music. I speak English, Hindi and Gujarati.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2F81F7&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF2E97&height=130&section=footer" width="100%" alt="" />
